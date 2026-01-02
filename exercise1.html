@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My first web page</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+    <h1>Ashinsa Rathnasekara</h1>
+    <p>I'm Ashinsa Rathnasekara.My home town is <b>Kurunegala</b>.I'm an undergraduate student who is currently pursuing
+        my degree in <i>faculty of Science</i> University of Jaffna.I am just a simple girl who is still trying to to
+        find my passion.I am not a <u>social butterfly</u> at all.I like be at home on my couch like a couch potato.But
+        I am trying my best to figure out my future as best I can.</p>
+    <h4 class="test">H<sub>2</sub>O</h4>
+    <h4 class="test">this is sample h4 tag</h4>
+    <h4>X<sup>2</sup>+Y<sup>2</sup></h4>
+    <ol>
+        <li>Pure Mathematics</li>
+        <li>Applied Mathematics</li>
+        <li>Statistics</li>
+    </ol>
+    <ul>
+        <li>Reading books</li>
+        <li>Scrolling instagram</li>
+        <li>Gaming</li>
+    </ul>
+    <img src="golden retriever.jpeg" alt="Golden retriever" width="140" height="105">
+    <table border="1">
+        <th rowspan="2">Name</th>
+        <th colspan="2">Marks</th>
+        <tr>
+            <th>Mathematics</th>
+            <th>Physics</th>
+        </tr>
+        <tr>
+            <td>Ashinsa</td>
+            <td>85</td>
+            <td>95</td>
+        </tr>
+        <tr>
+            <td>John</td>
+            <td>75</td>
+            <td>80</td>
+        </tr>
+        <tr>
+            <td>Kumari</td>
+            <td>75</td>
+            <td>86</td>
+        </tr>
+    </table>
+    <br>
+    <a href="https://www.google.com" target="_blank">Click me</a>
+
+    <form>
+        <div class="form-row">
+            <fieldset>
+                <legend>Personal Information</legend>
+                <label for="fname">First name</label>
+                <input id="fname" name="fname" type="text">
+
+                <label for="dob">Date of birth</label>
+                <input id="dob" name="dob" type="date">
+
+                <label>Gender</label>
+                <div class="radio-group">
+                    <input type="radio" id="gender_m" name="gender" value="male">
+                    <label for="gender_m">Male</label>
+                    <input type="radio" id="gender_f" name="gender" value="female">
+                    <label for="gender_f">Female</label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Contact information</legend>
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email">
+
+                <label for="phoneNo">Phone No</label>
+                <input id="phoneNo" name="phoneNo" type="tel">
+
+                <label for="address">Address</label>
+                <input id="address" name="address" type="text">
+            </fieldset>
+        </div>
+
+        <div style="margin-top:14px; display:flex; gap:12px">
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </div>
+    </form>
+
+    </div>
+</body>
+
+</html>
